@@ -1,0 +1,8 @@
+SimpleWebSocketServer
+dbus-python
+json
+paho-mqtt
+pygobject
+qrcode
+requests
+zeroconf==0.26.3
